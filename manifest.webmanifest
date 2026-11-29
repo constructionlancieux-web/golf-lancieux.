@@ -1,6 +1,6 @@
 {
-  "name": "Golf de Lancieux",
-  "short_name": "Lancieux",
+  "name": "Je joue au golf à Lancieux",
+  "short_name": "Golf Lancieux",
   "description": "Distance au green, vent, pluie, conseil de club et score",
   "start_url": "./index.html",
   "scope": "./",
